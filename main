@@ -1,0 +1,9 @@
+0000000000000000000000000000000000000000 93d6e4850f8e6b7c2c4b9c44cddb244f3cd48dd2 Claude <noreply@anthropic.com> 1796372310 +0530	commit (initial): Add project skeleton, schema and shared bootstrap
+93d6e4850f8e6b7c2c4b9c44cddb244f3cd48dd2 c5a9faae16821e801f6e8d53fd7fe1791a0c6ef5 Claude <noreply@anthropic.com> 1796372313 +0530	commit: Add code, points and claim rules
+c5a9faae16821e801f6e8d53fd7fe1791a0c6ef5 724b42fd214a80f42aa74efeff390b2896e8620b Claude <noreply@anthropic.com> 1796372313 +0530	commit: Add customer registration, redemption and rewards pages
+724b42fd214a80f42aa74efeff390b2896e8620b 93a0768bdf17fa8b6750dd860c98100d8e430a24 Claude <noreply@anthropic.com> 1796372313 +0530	commit: Add owner dashboard, code batches and monitoring
+93a0768bdf17fa8b6750dd860c98100d8e430a24 a2ed1c948a89e61e119e5378cab8b8cbe7e4821f Claude <noreply@anthropic.com> 1796372339 +0530	commit: Add rule, concurrency and web tests
+a2ed1c948a89e61e119e5378cab8b8cbe7e4821f b50a92c186785489d37449ed8b780e0fbf436685 Claude <noreply@anthropic.com> 1796372346 +0530	commit: Fix: a second batch discarded the first batch's undownloaded codes
+b50a92c186785489d37449ed8b780e0fbf436685 13c6532e1469fb1c56bedbbd91c95d720e3d01c4 Claude <noreply@anthropic.com> 1796372391 +0530	commit: Test: download the batch by its id
+13c6532e1469fb1c56bedbbd91c95d720e3d01c4 dacef14f2f5319a28c462737fab3eaada47b4d03 Claude <noreply@anthropic.com> 1796372449 +0530	commit: Fix: successful logins used up the shared-IP login limit
+dacef14f2f5319a28c462737fab3eaada47b4d03 be8f69070f128c568d8e32ab5a92136827bee200 Claude <noreply@anthropic.com> 1796372481 +0530	commit: Add README, assumptions, architecture, AI log and test plan
